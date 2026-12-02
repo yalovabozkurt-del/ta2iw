@@ -199,7 +199,8 @@
   .kv li span{color:var(--muted);text-align:right}
   @media(max-width:820px){.role-grid{grid-template-columns:1fr}}
 
-  .freq-cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .freq-cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;min-width:0}
+  .freq-cols > *{min-width:0}
   @media(max-width:900px){.freq-cols{grid-template-columns:1fr}}
 
   .ant-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -455,11 +456,6 @@
 </style>
 </head>
 <body>
-
-  <!-- Wix / barındırıcı bilgi bandı (kaldırmak için bu bloğu sil) -->
-  <div id="host-band" style="background:#0d2a44;border-bottom:1px solid #23486a;color:#a8c4dc;font-size:12.5px;padding:7px 22px;text-align:center">
-    Bu site <b style="color:#7fe3c4">TA2IW</b> tarafından hazırlandı · amatör telsiz bilgi sitesi
-  </div>
 
 <header>
   <div class="wrap nav">
